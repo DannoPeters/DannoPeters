@@ -36,7 +36,8 @@ Work
 
 Past Work
 - 🛰️ **Institute of Space and Atmospheric Studies:** [SuperDARN.ca](https://superdarn.ca/)
-- 🚁 **DIAS Airborne & DIAS Geophysics:** [DIASgeo.com](https://diasgeo.com/))
+- 🚁 **DIAS Airborne & DIAS Geophysics:** [DIASgeo.com](https://diasgeo.com/)
+- 🌾 **Precision AI:** [Precision.AI](https://www.precision.ai/)
 
 
 
