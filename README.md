@@ -26,8 +26,18 @@ Engineering Physics & Computer Science | Commercial Pilot (FAA & TC) | Aviation 
 
 ### 🌐 Find Me Around the Internet
 
+Personal
 - 🌐 **Website:** [DannoPeters.ca](https://dannopeters.ca)
 - 💼 **LinkedIn:** [linkedin.com/in/dannopeters](https://linkedin.com/in/dannopeters)
-- 🛰️ **Prairie3D:** [prairie3d.ca](https://prairie3d.ca)
+
+Work
+- 🗺️ **Prairie3D:** [Prairie3D.ca](https://prairie3d.ca)
+- 🛩️ **Mitchinson Flying Service:** [FlyMitchinson.com](https://flymitchinson.com)
+
+Past Work
+- 🛰️ **Institute of Space and Atmospheric Studies:** [SuperDARN.ca](https://superdarn.ca/)
+- 🚁 **DIAS Airborne & DIAS Geophysics:** [DIASgeo.com](https://diasgeo.com/))
+
+
 
 ---
