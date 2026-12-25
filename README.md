@@ -2,7 +2,7 @@
 
 ### Engineer 🛠️ | Programmer 💻 | Pilot ✈️
 
-I'm an engineer, programmer, pilot, and lifelong tinkerer who enjoys building things, solving interesting problems, and figuring out how things work (sometimes by taking them apart, and usually putting them back together).
+I'm an engineer-in-training, programmer, pilot, and lifelong tinkerer who enjoys building things, solving interesting problems, and figuring out how things work (sometimes by taking them apart, and usually putting them back together).
 
 I work at the intersection of **software, hardware, and the physical world**, with a focus on **data engineering, computer vision, AI, sensor fusion, and remote sensing**. I enjoy turning complex data into practical tools and technology that works beyond the lab.
 
